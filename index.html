@@ -1,0 +1,403 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Bear Agent: your own AI agent. Free, private, everywhere.</title>
+  <meta name="description" content="Bear Agent is a personal AI agent you run yourself. It chats, codes, browses the web, remembers what matters and answers you on Telegram, Discord, Slack, WhatsApp and more. Run it free and private with LM Studio.">
+  <meta name="theme-color" content="#110d0a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bear Agent: your own AI agent">
+  <meta property="og:description" content="Chats, codes, browses, remembers and runs on a schedule, on your machine or any server. Free and private with local models.">
+  <meta property="og:image" content="assets/img/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/bear-mark.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem("bear-site-theme");if(t&&t!=="honey")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/backdrop.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="backdrop" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="grid-lines"></span>
+    <canvas></canvas>
+    <span class="vignette"></span>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./" aria-label="Bear Agent home">
+        <img src="assets/img/bear-mark.svg" alt="" width="34" height="34">
+        <span>Bear <span class="brand-accent">Agent</span></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#features">Features</a></li>
+          <li><a href="#private">Free &amp; private</a></li>
+          <li><a href="#install">Install</a></li>
+          <li><a href="#themes">Themes</a></li>
+          <li><a href="#faq">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" data-link="repo" href="https://github.com/RPxGoon/bear-agent" aria-label="Bear Agent on GitHub" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-github"/></svg></a>
+        <a class="icon-btn" data-link="discord" href="https://discord.gg/WQxUfj9X5x" aria-label="Bear Agent on Discord" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-discord"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="#install">Get Bear <svg class="arrow"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+        <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg><use href="assets/img/icons.svg#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <!-- ── Hero ─────────────────────────────────────────────────────────── -->
+    <section class="container hero">
+      <div class="mark rise" style="--i:0">
+        <span class="halo"></span>
+        <span class="halo halo-2"></span>
+        <img src="assets/img/bear-mark.svg" alt="" width="100" height="100">
+      </div>
+      <p class="eyebrow rise" style="--i:1"><span class="dot"></span> Open source &middot; MIT licensed</p>
+      <h1 class="rise" style="--i:2">Meet your own <span class="gradient-text">AI agent</span>.</h1>
+      <p class="lede rise" style="--i:3">
+        Bear chats, codes, browses the web, remembers what matters to you and works on a schedule.
+        Run it on your own computer or any server, and talk to it from a browser panel, your terminal
+        or your favourite messaging app.
+      </p>
+      <div class="actions rise" style="--i:4">
+        <a class="btn btn-primary" href="#install">Install in one line <svg class="arrow"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+        <a class="btn btn-secondary" data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-discord"/></svg> Join the Discord</a>
+        <a class="btn btn-ghost" data-link="repo" data-path="/tree/main/website/docs" href="https://github.com/RPxGoon/bear-agent/tree/main/website/docs" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-book"/></svg> Read the docs</a>
+      </div>
+      <div class="hero-meta rise" style="--i:5">
+        <span><svg><use href="assets/img/icons.svg#i-lock"/></svg> Your data stays yours</span>
+        <span><svg><use href="assets/img/icons.svg#i-cpu"/></svg> Free with local models</span>
+        <span><svg><use href="assets/img/icons.svg#i-terminal"/></svg> macOS, Linux &amp; Windows</span>
+      </div>
+
+      <!-- The app preview: a sketch of the control panel with a short chat that plays in. -->
+      <div class="preview rise" style="--i:6">
+        <div class="window" role="img" aria-label="The Bear Agent control panel with a short chat: you ask for a morning brief, Bear searches the web, checks your calendar and schedules it for every weekday at 8:00.">
+          <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span class="window-url">localhost:9119 &middot; Bear Agent</span></div>
+          <aside class="window-side" aria-hidden="true">
+            <div class="side-brand"><img src="assets/img/bear-mark.svg" alt="">Bear</div>
+            <span class="side-item active"><svg><use href="assets/img/icons.svg#i-message"/></svg> Chat</span>
+            <span class="side-item"><svg><use href="assets/img/icons.svg#i-cpu"/></svg> Models</span>
+            <span class="side-item"><svg><use href="assets/img/icons.svg#i-list"/></svg> Sessions</span>
+            <span class="side-item"><svg><use href="assets/img/icons.svg#i-sparkle"/></svg> Skills</span>
+            <span class="side-item"><svg><use href="assets/img/icons.svg#i-clock"/></svg> Schedules</span>
+            <span class="side-item"><svg><use href="assets/img/icons.svg#i-globe"/></svg> Channels</span>
+            <span class="side-item"><svg><use href="assets/img/icons.svg#i-gear"/></svg> Settings</span>
+            <div class="side-foot"><span style="background:#f5a524"></span><span style="background:#b98cff"></span><span style="background:#39ff7a"></span><span style="background:#ff5fd2"></span></div>
+          </aside>
+          <div class="window-chat" aria-hidden="true">
+            <div class="msg msg-user">Every weekday at 8, send me a short brief on Telegram: weather, my calendar and the top AI news.</div>
+            <div class="msg msg-bear msg-typing"><span class="typing"><i></i><i></i><i></i></span></div>
+            <div class="msg msg-bear">
+              <div class="who"><img src="assets/img/bear-mark.svg" alt="">Bear</div>
+              <span class="tool-chip">web_search</span><span class="tool-chip">calendar</span><span class="tool-chip">cronjob</span>
+              <p style="margin-top:.45rem">Done. Your first brief goes out tomorrow at 8:00 to Telegram. Here's a preview of today's: 14&deg; and sunny, two meetings (10:30 design review, 15:00 1:1), and three AI stories worth your time.</p>
+            </div>
+            <div class="msg msg-user">Perfect. Also remember I like it short and with emoji 🐻</div>
+            <div class="msg msg-bear">
+              <div class="who"><img src="assets/img/bear-mark.svg" alt="">Bear</div>
+              Saved to memory ✨ Short, sweet and with emoji, every time.
+            </div>
+            <div class="composer">Message Bear… <span class="send"><svg><use href="assets/img/icons.svg#i-send"/></svg></span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="marquee-wrap rise" style="--i:7">
+        <p class="marquee-label">Talk to it from anywhere</p>
+        <div class="marquee" aria-label="Supported apps: Telegram, Discord, Slack, WhatsApp, Signal, Email, Matrix, Microsoft Teams, SMS, Google Chat, Mattermost, the browser panel, the terminal and editors.">
+          <div class="marquee-track" aria-hidden="true">
+            <span class="pill"><b style="--c:#2aabee"></b>Telegram</span>
+            <span class="pill"><b style="--c:#5865f2"></b>Discord</span>
+            <span class="pill"><b style="--c:#e01e5a"></b>Slack</span>
+            <span class="pill"><b style="--c:#25d366"></b>WhatsApp</span>
+            <span class="pill"><b style="--c:#3a76f0"></b>Signal</span>
+            <span class="pill"><b style="--c:#f5a524"></b>Email</span>
+            <span class="pill"><b style="--c:#0dbd8b"></b>Matrix</span>
+            <span class="pill"><b style="--c:#6264a7"></b>Microsoft Teams</span>
+            <span class="pill"><b style="--c:#f97316"></b>SMS</span>
+            <span class="pill"><b style="--c:#18bcf2"></b>Google Chat</span><span class="pill"><b style="--c:#5b8def"></b>Mattermost</span>
+            <span class="pill"><b style="--c:#f6e7d4"></b>Browser panel</span>
+            <span class="pill"><b style="--c:#39ff7a"></b>Terminal</span>
+            <span class="pill"><b style="--c:#b98cff"></b>Code editors</span>
+            <!-- second copy for the seamless loop -->
+            <span class="pill"><b style="--c:#2aabee"></b>Telegram</span>
+            <span class="pill"><b style="--c:#5865f2"></b>Discord</span>
+            <span class="pill"><b style="--c:#e01e5a"></b>Slack</span>
+            <span class="pill"><b style="--c:#25d366"></b>WhatsApp</span>
+            <span class="pill"><b style="--c:#3a76f0"></b>Signal</span>
+            <span class="pill"><b style="--c:#f5a524"></b>Email</span>
+            <span class="pill"><b style="--c:#0dbd8b"></b>Matrix</span>
+            <span class="pill"><b style="--c:#6264a7"></b>Microsoft Teams</span>
+            <span class="pill"><b style="--c:#f97316"></b>SMS</span>
+            <span class="pill"><b style="--c:#18bcf2"></b>Google Chat</span><span class="pill"><b style="--c:#5b8def"></b>Mattermost</span>
+            <span class="pill"><b style="--c:#f6e7d4"></b>Browser panel</span>
+            <span class="pill"><b style="--c:#39ff7a"></b>Terminal</span>
+            <span class="pill"><b style="--c:#b98cff"></b>Code editors</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Features ─────────────────────────────────────────────────────── -->
+    <section class="section" id="features">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">What it does</span>
+          <h2>One agent. Everything you'd want it to do.</h2>
+          <p>Bear isn't a chat window bolted onto a model. It uses tools, learns from its work and keeps going when you close the tab.</p>
+        </div>
+
+        <div class="features">
+          <article class="card feature reveal" style="--i:0">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-panel"/></svg></span>
+            <h3>A control panel for everything</h3>
+            <p>Chat, models, sessions, files, skills, plugins, schedules, channels and keys in one browser panel, with a Getting started guide built in.</p>
+          </article>
+          <article class="card feature reveal" style="--i:1">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-lock"/></svg></span>
+            <h3>Free and private models</h3>
+            <p>Connect LM Studio, Ollama, llama.cpp, Jan or vLLM in one click. No API key, and nothing leaves your machine.</p>
+          </article>
+          <article class="card feature reveal" style="--i:2">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-message"/></svg></span>
+            <h3>Lives where you do</h3>
+            <p>Telegram, Discord, Slack, WhatsApp, Signal, email and more from one gateway, with voice memo transcription.</p>
+          </article>
+          <article class="card feature reveal" style="--i:0">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-brain"/></svg></span>
+            <h3>Learns as it goes</h3>
+            <p>A memory it curates itself, skills it writes and improves from experience, and full-text search over every past conversation.</p>
+          </article>
+          <article class="card feature reveal" style="--i:1">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-clock"/></svg></span>
+            <h3>Works while you sleep</h3>
+            <p>A built-in scheduler for daily briefs, nightly reports and reminders, delivered to whichever app you like.</p>
+          </article>
+          <article class="card feature reveal" style="--i:2">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-server"/></svg></span>
+            <h3>Runs anywhere</h3>
+            <p>Your laptop, a $5 VPS, Docker, SSH or serverless sandboxes that cost next to nothing while idle.</p>
+          </article>
+          <article class="card feature feature-wide reveal" style="--i:0">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-palette"/></svg></span>
+            <h3>Make it yours</h3>
+            <p>Pick a theme, give it a personality in plain words, run several agents side by side with their own memory and skills, and add plugins from the marketplace.</p>
+            <div class="theme-dots" aria-hidden="true">
+              <span class="mini-dot" style="--d:#f5a524"></span><span class="mini-dot" style="--d:#f4f4f4"></span><span class="mini-dot" style="--d:#b98cff"></span><span class="mini-dot" style="--d:#39ff7a"></span><span class="mini-dot" style="--d:#ff5fd2"></span><span class="mini-dot" style="--d:#5ef2c8"></span><span class="mini-dot" style="--d:#d9b56a"></span><span class="mini-dot" style="--d:#f97316"></span><span class="mini-dot" style="--d:#8ea8ff"></span><span class="mini-dot" style="--d:#f9a8d4"></span>
+            </div>
+          </article>
+          <article class="card feature reveal" style="--i:1">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-terminal"/></svg></span>
+            <h3>Real tools</h3>
+            <p>A terminal, files, web search and a browser, code execution, images and voice, with approval prompts before anything risky.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Free and private ─────────────────────────────────────────────── -->
+    <section class="section section-tight" id="private">
+      <div class="container split">
+        <div class="reveal">
+          <span class="free-tag"><svg><use href="assets/img/icons.svg#i-lock"/></svg> Free and private</span>
+          <h2>Run it on your own computer. Pay nothing.</h2>
+          <p>Bear works with models running right on your machine. Your chats, files and memories never leave it, and there's no bill at the end of the month.</p>
+          <ul class="checklist">
+            <li><svg><use href="assets/img/icons.svg#i-check"/></svg><span><strong>No API key, no account.</strong> Point it at LM Studio and go.</span></li>
+            <li><svg><use href="assets/img/icons.svg#i-check"/></svg><span><strong>Works offline.</strong> Handy on a plane, essential for sensitive work.</span></li>
+            <li><svg><use href="assets/img/icons.svg#i-check"/></svg><span><strong>Switch any time.</strong> Bring a key for OpenRouter, OpenAI, Anthropic, Google and many more when you want a bigger brain.</span></li>
+          </ul>
+          <div class="server-row" aria-label="Local model servers that work">
+            <span>LM Studio</span><span>Ollama</span><span>llama.cpp</span><span>Jan</span><span>vLLM</span><span>Any OpenAI-compatible server</span>
+          </div>
+        </div>
+        <ol class="steps">
+          <li class="card step reveal" style="--i:0">
+            <span class="step-num">1</span>
+            <div><h3>Install LM Studio</h3><p>Download it from <a href="https://lmstudio.ai" target="_blank" rel="noopener" style="color:var(--honey)">lmstudio.ai</a> and grab a model in the Discover tab. Qwen 3 8B, Llama 3.1 8B or Gemma 3 12B are great first picks.</p></div>
+          </li>
+          <li class="card step reveal" style="--i:1">
+            <span class="step-num">2</span>
+            <div><h3>Start the server</h3><p>In the Developer tab, load your model and switch on <strong>Start server</strong>. It listens on port 1234.</p></div>
+          </li>
+          <li class="card step reveal" style="--i:2">
+            <span class="step-num">3</span>
+            <div><h3>Press Detect</h3><p>In Bear's panel, open <strong>Models</strong>, press <strong>Detect</strong>, choose the model and press <strong>Use this model</strong>. That's it.</p></div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ── Install ──────────────────────────────────────────────────────── -->
+    <section class="section" id="install">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Install</span>
+          <h2>Up and running in about two minutes.</h2>
+          <p>One line installs Bear and everything it needs. Then open the panel and it walks you through the rest.</p>
+        </div>
+
+        <div class="card install reveal">
+          <div class="tabs" role="tablist" aria-label="Your system">
+            <span class="tab-glider" aria-hidden="true"></span>
+            <button class="tab" role="tab" id="tab-unix" aria-controls="panel-unix" data-os="unix" type="button"><svg><use href="assets/img/icons.svg#i-apple"/></svg> macOS &amp; Linux</button>
+            <button class="tab" role="tab" id="tab-windows" aria-controls="panel-windows" data-os="windows" type="button"><svg><use href="assets/img/icons.svg#i-windows"/></svg> Windows</button>
+          </div>
+          <div role="tabpanel" id="panel-unix" aria-labelledby="tab-unix">
+            <div class="code"><span data-copy="curl -fsSL https://raw.githubusercontent.com/RPxGoon/bear-agent/main/scripts/install.sh | bash"><span class="prompt">$ </span>curl -fsSL https://raw.githubusercontent.com/RPxGoon/bear-agent/main/scripts/install.sh | bash</span><button class="copy" type="button" aria-label="Copy the install command"><svg class="idle"><use href="assets/img/icons.svg#i-copy"/></svg><svg class="done"><use href="assets/img/icons.svg#i-tick"/></svg></button></div>
+          </div>
+          <div role="tabpanel" id="panel-windows" aria-labelledby="tab-windows" hidden>
+            <div class="code"><span data-copy="iex (irm https://raw.githubusercontent.com/RPxGoon/bear-agent/main/scripts/install.ps1)"><span class="prompt">PS&gt; </span>iex (irm https://raw.githubusercontent.com/RPxGoon/bear-agent/main/scripts/install.ps1)</span><button class="copy" type="button" aria-label="Copy the install command"><svg class="idle"><use href="assets/img/icons.svg#i-copy"/></svg><svg class="done"><use href="assets/img/icons.svg#i-tick"/></svg></button></div>
+          </div>
+          <div class="code" style="margin-top:.6rem"><span data-copy="bear dashboard"><span class="prompt">$ </span>bear dashboard   <span class="comment"># open the control panel in your browser</span></span><button class="copy" type="button" aria-label="Copy the command"><svg class="idle"><use href="assets/img/icons.svg#i-copy"/></svg><svg class="done"><use href="assets/img/icons.svg#i-tick"/></svg></button></div>
+          <p class="install-note">Windows: paste it into PowerShell. Settings live in <code>~/.bear/config.yaml</code> and your keys stay on your machine in <code>~/.bear/.env</code>.</p>
+        </div>
+
+        <div class="commands">
+          <div class="card cmd reveal" style="--i:0"><code>bear</code><span>chat in the terminal</span></div>
+          <div class="card cmd reveal" style="--i:1"><code>bear dashboard</code><span>the browser control panel</span></div>
+          <div class="card cmd reveal" style="--i:0"><code>bear model</code><span>choose a provider and model</span></div>
+          <div class="card cmd reveal" style="--i:1"><code>bear gateway</code><span>Telegram, Discord and friends</span></div>
+          <div class="card cmd reveal" style="--i:0"><code>bear update</code><span>update to the newest version</span></div>
+          <div class="card cmd reveal" style="--i:1"><code>bear doctor</code><span>diagnose problems</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Themes ───────────────────────────────────────────────────────── -->
+    <section class="section section-tight" id="themes">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Themes</span>
+          <h2>Dress your bear up.</h2>
+          <p>The panel ships with a dozen themes. Try a few right here: this whole page, background included, follows your pick.</p>
+        </div>
+        <div class="themes">
+          <button class="theme-card reveal" style="--i:0;--sw-bg:#110d0a;--sw-fg:#f6e7d4;--sw-a:#f5a524;--sw-b:#e0761a" data-theme-name="honey" type="button" aria-pressed="true"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Bear Honey</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:1;--sw-bg:#0c0717;--sw-fg:#ece4ff;--sw-a:#b98cff;--sw-b:#7c3aed" data-theme-name="midnight-purple" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Midnight Purple</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:2;--sw-bg:#020604;--sw-fg:#c9ffd9;--sw-a:#39ff7a;--sw-b:#00c853" data-theme-name="hacker" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Hacker</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:3;--sw-bg:#120a24;--sw-fg:#ffe6f7;--sw-a:#ff5fd2;--sw-b:#a855f7" data-theme-name="synthwave" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Synthwave</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:4;--sw-bg:#06141a;--sw-fg:#dffcf3;--sw-a:#5ef2c8;--sw-b:#22b8cf" data-theme-name="aurora" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Aurora</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:0;--sw-bg:#0b130e;--sw-fg:#e6f2d8;--sw-a:#d9b56a;--sw-b:#b7832f" data-theme-name="forest" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Forest</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:1;--sw-bg:#140a06;--sw-fg:#ffe9dc;--sw-a:#f97316;--sw-b:#c2410c" data-theme-name="ember" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Ember</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:2;--sw-bg:#0a0d1c;--sw-fg:#e3e8ff;--sw-a:#8ea8ff;--sw-b:#5b6cf0" data-theme-name="midnight" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Midnight</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:3;--sw-bg:#1a0f15;--sw-fg:#ffd4e1;--sw-a:#f9a8d4;--sw-b:#ec4899" data-theme-name="rose" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Rosé</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+          <button class="theme-card reveal" style="--i:4;--sw-bg:#060606;--sw-fg:#f2f2f2;--sw-a:#f4f4f4;--sw-b:#bdbdbd" data-theme-name="noir" type="button" aria-pressed="false"><span class="theme-swatch"></span><span class="theme-name"><span class="theme-label">Noir</span><svg><use href="assets/img/icons.svg#i-tick"/></svg></span></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── FAQ ──────────────────────────────────────────────────────────── -->
+    <section class="section" id="faq">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">FAQ</span>
+          <h2>Good questions.</h2>
+        </div>
+        <div class="faq">
+          <details class="reveal" style="--i:0">
+            <summary>Is Bear Agent really free? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Yes. Bear is open source under the MIT license. With a local model (LM Studio, Ollama and friends) it costs nothing to run. If you choose a cloud model, you pay that provider for what you use, and Bear shows you the cost.</p></div>
+          </details>
+          <details class="reveal" style="--i:1">
+            <summary>What computer do I need? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Bear itself is light: any recent Mac, Linux machine or Windows PC, or a small VPS. Running a model locally is the heavy part: 16&nbsp;GB of RAM handles 7–8B models nicely, and a GPU or Apple Silicon makes them quick.</p></div>
+          </details>
+          <details class="reveal" style="--i:2">
+            <summary>Where does my data go? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Your settings, chats, memories and keys live in <code>~/.bear</code> on the machine Bear runs on. Nothing is uploaded anywhere. With a cloud model, the messages of a conversation go to that model's provider, and that's all.</p></div>
+          </details>
+          <details class="reveal" style="--i:3">
+            <summary>Which AI models can it use? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Local models through LM Studio, Ollama, llama.cpp, Jan, vLLM or any OpenAI-compatible server, plus hosted ones from OpenRouter, OpenAI, Anthropic, Google, xAI, DeepSeek, Qwen, Kimi and many more. Switch with <code>bear model</code> or the Models page.</p></div>
+          </details>
+          <details class="reveal" style="--i:4">
+            <summary>Can I talk to it from my phone? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Yes. Run <code>bear gateway setup</code> (or use Channels in the panel) to connect Telegram, Discord, Slack, WhatsApp, Signal, email and more. Your bear answers there, voice memos included.</p></div>
+          </details>
+          <details class="reveal" style="--i:5">
+            <summary>Is it safe to let an agent run commands? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Bear asks before anything risky, such as deleting files or changing its own settings, and you choose how strict it is. You can also run its terminal in Docker or a remote sandbox so it never touches your own machine.</p></div>
+          </details>
+          <details class="reveal" style="--i:6">
+            <summary>I'm stuck. Where do I get help? <span class="plus" aria-hidden="true"></span></summary>
+            <div class="answer"><p>Run <code>bear doctor</code> first. Then ask in the <a data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener">Discord</a> or <a href="contact.html">get in touch</a>; people there are happy to help.</p></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Call to action ───────────────────────────────────────────────── -->
+    <section class="container section-tight" style="padding-bottom:2rem">
+      <div class="cta reveal">
+        <img class="bear-peek" src="assets/img/bear-mark.svg" alt="">
+        <h2>Your bear is waiting for you.</h2>
+        <p>Install it in one line, give it a brain and say hello. Come show us what you build.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="#install">Get started <svg class="arrow"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+          <a class="btn btn-discord" data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-discord"/></svg> Join the Discord</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="./"><img src="assets/img/bear-mark.svg" alt="" width="34" height="34"><span>Bear <span class="brand-accent">Agent</span></span></a>
+          <p>Your own AI agent. It chats, codes, browses, remembers and runs on a schedule, wherever you are.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#private">Free &amp; private</a></li>
+            <li><a href="#install">Install</a></li>
+            <li><a href="#themes">Themes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a data-link="repo" data-path="/tree/main/website/docs" href="https://github.com/RPxGoon/bear-agent/tree/main/website/docs" target="_blank" rel="noopener">Documentation</a></li>
+            <li><a data-link="repo" href="https://github.com/RPxGoon/bear-agent" target="_blank" rel="noopener">Source code</a></li>
+            <li><a data-link="repo" data-path="/releases" href="https://github.com/RPxGoon/bear-agent/releases" target="_blank" rel="noopener">Releases</a></li>
+            <li><a href="#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener">Discord</a></li>
+            <li><a data-link="repo" data-path="/issues" href="https://github.com/RPxGoon/bear-agent/issues" target="_blank" rel="noopener">Report a bug</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span>&copy; <span data-year>2026</span> Bear Agent. Open source under the MIT license.</span>
+        <span>Made with <svg style="display:inline;width:.9em;height:.9em;vertical-align:-1px;color:var(--honey)"><use href="assets/img/icons.svg#i-heart"/></svg> and honey.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"><svg><use href="assets/img/icons.svg#i-check"/></svg><span class="toast-text"></span></div>
+</body>
+</html>

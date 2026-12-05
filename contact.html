@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact: Bear Agent</title>
+  <meta name="description" content="Get in touch with the Bear Agent team: Discord, bug reports, feature ideas or a message.">
+  <meta name="theme-color" content="#110d0a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bear Agent: your own AI agent">
+  <meta property="og:description" content="Chats, codes, browses, remembers and runs on a schedule, on your machine or any server. Free and private with local models.">
+  <meta property="og:image" content="assets/img/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/bear-mark.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem("bear-site-theme");if(t&&t!=="honey")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/backdrop.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="backdrop" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="grid-lines"></span>
+    <canvas></canvas>
+    <span class="vignette"></span>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./" aria-label="Bear Agent home">
+        <img src="assets/img/bear-mark.svg" alt="" width="34" height="34">
+        <span>Bear <span class="brand-accent">Agent</span></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="index.html#private">Free &amp; private</a></li>
+          <li><a href="index.html#install">Install</a></li>
+          <li><a href="index.html#themes">Themes</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" data-link="repo" href="https://github.com/RPxGoon/bear-agent" aria-label="Bear Agent on GitHub" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-github"/></svg></a>
+        <a class="icon-btn" data-link="discord" href="https://discord.gg/WQxUfj9X5x" aria-label="Bear Agent on Discord" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-discord"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="index.html#install">Get Bear <svg class="arrow"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+        <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg><use href="assets/img/icons.svg#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container page-hero">
+      <div class="mark rise" style="--i:0">
+        <span class="halo"></span>
+        <span class="halo halo-2"></span>
+        <img src="assets/img/bear-mark.svg" alt="" width="84" height="84" style="width:5.25rem;height:5.25rem">
+      </div>
+      <p class="eyebrow rise" style="--i:1"><span class="dot"></span> We're friendly</p>
+      <h1 class="rise" style="--i:2">Say <span class="gradient-text">hello</span>.</h1>
+      <p class="lede rise" style="--i:3">Questions, bug reports, ideas or just showing off what your bear built: we'd love to hear it. The Discord is the fastest way to reach us and the rest of the community.</p>
+    </section>
+
+    <section class="container" style="padding-bottom:4rem">
+      <div class="contact-grid">
+        <div class="channels">
+          <a class="card channel channel-discord rise" style="--i:4" data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-discord"/></svg></span>
+            <div><h3>Discord</h3><p>Chat with us and other bear owners. Help with setup, skills, themes and news.</p></div>
+            <svg class="go"><use href="assets/img/icons.svg#i-arrow"/></svg>
+          </a>
+          <a class="card channel rise" style="--i:5" data-link="repo" data-path="/issues/new?labels=bug" href="https://github.com/RPxGoon/bear-agent/issues/new?labels=bug" target="_blank" rel="noopener">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-bug"/></svg></span>
+            <div><h3>Report a bug</h3><p>Something broken? Open an issue on GitHub. Running <code>bear doctor</code> first helps a lot.</p></div>
+            <svg class="go"><use href="assets/img/icons.svg#i-arrow"/></svg>
+          </a>
+          <a class="card channel rise" style="--i:6" data-link="repo" data-path="/issues/new?labels=enhancement" href="https://github.com/RPxGoon/bear-agent/issues/new?labels=enhancement" target="_blank" rel="noopener">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-idea"/></svg></span>
+            <div><h3>Suggest a feature</h3><p>Got an idea that would make Bear better? Tell us about it.</p></div>
+            <svg class="go"><use href="assets/img/icons.svg#i-arrow"/></svg>
+          </a>
+          <a class="card channel rise" style="--i:7" data-link="repo" href="https://github.com/RPxGoon/bear-agent" target="_blank" rel="noopener">
+            <span class="icon-tile"><svg><use href="assets/img/icons.svg#i-github"/></svg></span>
+            <div><h3>Contribute</h3><p>Bear is open source. Star it, fork it, send a pull request.</p></div>
+            <svg class="go"><use href="assets/img/icons.svg#i-arrow"/></svg>
+          </a>
+        </div>
+
+        <div class="card form-card rise" style="--i:5">
+          <h2>Send a message</h2>
+          <p>Fill this in and we'll get back to you.</p>
+          <form class="form" id="contact-form" novalidate>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-name">Your name</label>
+                <input id="f-name" name="name" type="text" autocomplete="name" placeholder="Ada Lovelace" required maxlength="80">
+                <span class="error">Tell us what to call you.</span>
+              </div>
+              <div class="field">
+                <label for="f-email">Email <span style="opacity:.6">(optional)</span></label>
+                <input id="f-email" name="email" type="email" autocomplete="email" placeholder="you@example.com" maxlength="120">
+                <span class="error">That doesn't look like an email address.</span>
+              </div>
+            </div>
+            <div class="form-row">
+              <div class="field">
+                <label for="f-topic">What's it about?</label>
+                <select id="f-topic" name="topic">
+                  <option value="question">A question</option>
+                  <option value="bug">A bug</option>
+                  <option value="idea">An idea</option>
+                  <option value="partnership">Working together</option>
+                  <option value="other">Something else</option>
+                </select>
+              </div>
+              <div class="field">
+                <label for="f-subject">Subject</label>
+                <input id="f-subject" name="subject" type="text" placeholder="LM Studio won't connect" required maxlength="120">
+                <span class="error">Add a short subject.</span>
+              </div>
+            </div>
+            <div class="field">
+              <label for="f-message">Message</label>
+              <textarea id="f-message" name="message" placeholder="Tell us what's going on…" required maxlength="4000"></textarea>
+              <span class="error">Write a message first.</span>
+            </div>
+            <div class="form-foot">
+              <small id="send-via">Sending opens a pre-filled GitHub issue: check it and press Create.</small>
+              <button class="btn btn-primary" type="submit">Send message <svg class="arrow"><use href="assets/img/icons.svg#i-send"/></svg></button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-foot">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="./"><img src="assets/img/bear-mark.svg" alt="" width="34" height="34"><span>Bear <span class="brand-accent">Agent</span></span></a>
+          <p>Your own AI agent. It chats, codes, browses, remembers and runs on a schedule, wherever you are.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="index.html#private">Free &amp; private</a></li>
+            <li><a href="index.html#install">Install</a></li>
+            <li><a href="index.html#themes">Themes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a data-link="repo" data-path="/tree/main/website/docs" href="https://github.com/RPxGoon/bear-agent/tree/main/website/docs" target="_blank" rel="noopener">Documentation</a></li>
+            <li><a data-link="repo" href="https://github.com/RPxGoon/bear-agent" target="_blank" rel="noopener">Source code</a></li>
+            <li><a data-link="repo" data-path="/releases" href="https://github.com/RPxGoon/bear-agent/releases" target="_blank" rel="noopener">Releases</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener">Discord</a></li>
+            <li><a data-link="repo" data-path="/issues" href="https://github.com/RPxGoon/bear-agent/issues" target="_blank" rel="noopener">Report a bug</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span>&copy; <span data-year>2026</span> Bear Agent. Open source under the MIT license.</span>
+        <span>Made with <svg style="display:inline;width:.9em;height:.9em;vertical-align:-1px;color:var(--honey)"><use href="assets/img/icons.svg#i-heart"/></svg> and honey.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"><svg><use href="assets/img/icons.svg#i-check"/></svg><span class="toast-text"></span></div>
+</body>
+</html>
