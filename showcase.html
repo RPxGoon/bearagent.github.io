@@ -1,0 +1,288 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Showcase: Bear Agent</title>
+  <meta name="description" content="Screenshots and a live recording of Bear Agent: Bear HQ, where your agents work together as a crew, the Kanban board, the control panel and the terminal.">
+  <meta name="theme-color" content="#110d0a">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Bear Agent: your own AI agent">
+  <meta property="og:description" content="Chats, codes, browses, remembers and runs on a schedule, on your machine or any server. Free and private with local models.">
+  <meta property="og:image" content="assets/img/og-banner.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="assets/img/bear-mark.svg" type="image/svg+xml">
+  <link rel="alternate icon" href="favicon.ico">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap">
+  <link rel="stylesheet" href="assets/css/site.css">
+  <script>try{var t=localStorage.getItem("bear-site-theme");if(t&&t!=="honey")document.documentElement.setAttribute("data-theme",t)}catch(e){}</script>
+  <script src="assets/js/config.js" defer></script>
+  <script src="assets/js/backdrop.js" defer></script>
+  <script src="assets/js/site.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="backdrop" aria-hidden="true">
+    <span class="orb orb-a"></span>
+    <span class="orb orb-b"></span>
+    <span class="orb orb-c"></span>
+    <span class="grid-lines"></span>
+    <canvas></canvas>
+    <span class="vignette"></span>
+  </div>
+
+  <header class="site-nav">
+    <div class="container nav-inner">
+      <a class="brand" href="./" aria-label="Bear Agent home">
+        <img src="assets/img/bear-mark.svg" alt="" width="34" height="34">
+        <span>Bear <span class="brand-accent">Agent</span></span>
+      </a>
+      <nav aria-label="Main">
+        <ul class="nav-links" id="nav-links">
+          <li><a href="index.html#features">Features</a></li>
+          <li><a href="showcase.html" aria-current="page">Showcase</a></li>
+          <li><a href="index.html#private">Free &amp; private</a></li>
+          <li><a href="index.html#install">Install</a></li>
+          <li><a href="index.html#themes">Themes</a></li>
+          <li><a href="index.html#faq">FAQ</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+      <div class="nav-actions">
+        <a class="icon-btn" data-link="repo" href="https://github.com/RPxGoon/bear-agent" aria-label="Bear Agent on GitHub" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-github"/></svg></a>
+        <a class="icon-btn" data-link="discord" href="https://discord.gg/WQxUfj9X5x" aria-label="Bear Agent on Discord" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-discord"/></svg></a>
+        <a class="btn btn-primary btn-sm" href="index.html#install">Get Bear <svg class="arrow"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+        <button class="icon-btn menu-btn" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav-links"><svg><use href="assets/img/icons.svg#i-menu"/></svg></button>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="container page-hero">
+      <div class="mark rise" style="--i:0">
+        <span class="halo"></span>
+        <span class="halo halo-2"></span>
+        <img src="assets/img/bear-mark.svg" alt="" width="84" height="84" style="width:5.25rem;height:5.25rem">
+      </div>
+      <p class="eyebrow rise" style="--i:1"><span class="dot"></span> Showcase</p>
+      <h1 class="rise" style="--i:2">See your <span class="gradient-text">crew</span> at work.</h1>
+      <p class="lede rise" style="--i:3">Real screenshots from Bear Agent, nothing mocked up. A whole team of agents working in one building, a control panel that stays out of your way, and a terminal with a bear in it.</p>
+    </section>
+
+    <!-- ── The live building ───────────────────────────────────────────── -->
+    <section class="container showcase-hero">
+      <figure class="sc-frame reveal">
+        <div class="window-bar" aria-hidden="true"><i></i><i></i><i></i><span class="window-url">localhost:9119/hq &middot; Bear HQ</span></div>
+        <video class="sc-video" autoplay muted loop playsinline preload="metadata" poster="assets/img/showcase/hq-live-poster.jpg" aria-label="Bear HQ running live: workers walk between rooms as tasks start, get stuck and finish.">
+          <source src="assets/img/showcase/hq-live.webm" type="video/webm">
+          <source src="assets/img/showcase/hq-live.mp4" type="video/mp4">
+        </video>
+      </figure>
+      <p class="sc-caption reveal"><b>Bear HQ, recorded live.</b> Each bear is one of your agents. When a task starts, its bear walks to a desk on the workfloor. When it gets stuck it heads to the help desk, finished work goes to the review room, and anyone with nothing to do hangs out in the lounge. Nothing here is scripted: the building reads the real task board.</p>
+    </section>
+
+    <!-- ── How the crew works ──────────────────────────────────────────── -->
+    <section class="section" id="crew">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">Many agents, one team</span>
+          <h2>How a crew of agents works together.</h2>
+          <p>Bear can be one helper, or a whole team. Here is what happens when you give the team a job.</p>
+        </div>
+
+        <ol class="flow">
+          <li class="card flow-step reveal" style="--i:0">
+            <span class="flow-num">1</span>
+            <h3>Every profile is a worker</h3>
+            <p>Make a profile called Writer, Coder or Researcher. Each one is a full Bear agent with its own model, memory, skills and personality. In HQ it shows up as its own bear.</p>
+          </li>
+          <li class="card flow-step reveal" style="--i:1">
+            <span class="flow-num">2</span>
+            <h3>Tasks go on the board</h3>
+            <p>You, a schedule, or another agent puts a task on the Kanban board. Tasks can wait on each other, so "write the post" only starts once "do the research" is done.</p>
+          </li>
+          <li class="card flow-step reveal" style="--i:2">
+            <span class="flow-num">3</span>
+            <h3>The dispatcher hands them out</h3>
+            <p>Run <code>bear gateway start</code> and a dispatcher gives each ready task to the right worker. Every worker runs as its own process, so several can work at the same time.</p>
+          </li>
+          <li class="card flow-step reveal" style="--i:0">
+            <span class="flow-num">4</span>
+            <h3>Workers bring in helpers</h3>
+            <p>A worker can split a big job and send out subagents with <code>delegate_task</code>: up to 10 at once by default, each with a fresh context. Only their short summaries come back, so the worker stays focused.</p>
+          </li>
+          <li class="card flow-step reveal" style="--i:1">
+            <span class="flow-num">5</span>
+            <h3>They ask when they're stuck</h3>
+            <p>A worker that needs a decision stops and asks, instead of guessing. Its question lands in your inbox, and you answer from the panel or from your phone.</p>
+          </li>
+          <li class="card flow-step reveal" style="--i:2">
+            <span class="flow-num">6</span>
+            <h3>You review, they learn</h3>
+            <p>Finished work waits for your OK in the review room. Ask for changes and it goes back to the same worker, who keeps what it learned for next time.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ── Screens ─────────────────────────────────────────────────────── -->
+    <section class="section section-tight" id="screens">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="eyebrow">A closer look</span>
+          <h2>Clean screens for every job.</h2>
+          <p>Click any screenshot to see it full size.</p>
+        </div>
+
+        <div class="shots">
+          <article class="shot reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/hq-overview.webp" aria-label="Open the Bear HQ overview full size">
+              <img src="assets/img/showcase/hq-overview.webp" alt="Bear HQ: a cut-away building with a task board, workfloor, server room, help desk, review room, lounge and office, next to a crew manifest listing six workers and what each is doing." loading="lazy" width="1920" height="1200">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Bear HQ</span>
+              <h3>Your whole crew on one screen</h3>
+              <p>The building on the left shows where everyone is. The crew manifest on the right lists each worker, what it's doing right now, how long it has been at it and its last check-in.</p>
+              <p>The badges along the top count who is working, who is up next, who needs you and what's waiting for review.</p>
+            </div>
+          </article>
+
+          <article class="shot shot-flip reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/hq-chat.webp" aria-label="Open the worker chat full size">
+              <img src="assets/img/showcase/hq-chat.webp" alt="A worker's side panel open on the Chat tab, with a conversation between you and the Researcher." loading="lazy" width="1920" height="1200">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Talk to a worker</span>
+              <h3>Click a bear to chat with it</h3>
+              <p>Each worker has a panel with four tabs: <b>Now</b> for what it's doing, <b>Chat</b> to talk to it directly, <b>History</b> for everything it has finished and <b>Log</b> for the raw output.</p>
+              <p>You can also give it a new task right from the panel.</p>
+            </div>
+          </article>
+
+          <article class="shot reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/hq-help.webp" aria-label="Open the help desk view full size">
+              <img src="assets/img/showcase/hq-help.webp" alt="The Writer worker standing at the help desk. Its panel says it is stuck on the launch blog post and asks which date the launch is, with a box to answer and an Unblock button." loading="lazy" width="1920" height="1200">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Help desk</span>
+              <h3>Stuck workers ask, you answer</h3>
+              <p>Here the Writer needs the launch date before it can finish the blog post, so it waits at the help desk. Type the answer, hit <b>Unblock</b> and it picks the task right back up.</p>
+              <p>Its queue shows what it will do next.</p>
+            </div>
+          </article>
+
+          <article class="shot shot-flip reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/hq-inbox.webp" aria-label="Open the inbox full size">
+              <img src="assets/img/showcase/hq-inbox.webp" alt="The inbox: notes from workers asking for answers and reviews, each with buttons to reply, approve or open the task." loading="lazy" width="1920" height="1200">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Inbox</span>
+              <h3>Everything that needs you, in one place</h3>
+              <p>When a worker needs an answer or a sign-off, it walks over to your office and drops a note in your inbox. Answer questions, approve work or send it back with notes, all without leaving the page.</p>
+            </div>
+          </article>
+
+          <article class="shot reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/dash-kanban.webp" aria-label="Open the Kanban board full size">
+              <img src="assets/img/showcase/dash-kanban.webp" alt="The Kanban board with Triage, Todo, Scheduled and Ready columns and task cards assigned to workers." loading="lazy" width="1920" height="1200">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Kanban</span>
+              <h3>The board behind the building</h3>
+              <p>HQ is a friendly view of this board. New ideas land in <b>Triage</b>, where an agent can flesh them out. Tasks move to <b>Ready</b> once nothing blocks them, and the dispatcher hands them to the worker named on the card.</p>
+              <p>Run several boards, filter by worker and see at a glance what needs attention.</p>
+            </div>
+          </article>
+
+          <article class="shot shot-flip reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/dash-home.webp" aria-label="Open the welcome screen full size">
+              <img src="assets/img/showcase/dash-home.webp" alt="The control panel's welcome screen: 'Meet your own AI agent' with three steps: pick a brain, say hello, make it yours." loading="lazy" width="1920" height="1200">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Control panel</span>
+              <h3>Set up in about two minutes</h3>
+              <p>The first time you open the panel, three steps get you going: pick a model (free and private with LM Studio, or any API key), say hello, then make it yours with a theme, a personality and your chat apps.</p>
+            </div>
+          </article>
+
+          <article class="shot reveal">
+            <button class="shot-img" type="button" data-full="assets/img/showcase/cli-banner.webp" aria-label="Open the terminal banner full size">
+              <img src="assets/img/showcase/cli-banner.webp" alt="The bear command in a terminal: a dotted bear face next to the model, folder and session, with lists of available tools and skills." loading="lazy" width="1920" height="932">
+            </button>
+            <div class="shot-text">
+              <span class="shot-tag">Terminal</span>
+              <h3>A bear in your terminal</h3>
+              <p>Prefer the keyboard? Type <code>bear</code>. You get the same agent with the same memory and skills, and a quick look at which model it's using and which tools and skills are ready.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ── Call to action ───────────────────────────────────────────────── -->
+    <section class="container section-tight" style="padding-bottom:2rem">
+      <div class="cta reveal">
+        <img class="bear-peek" src="assets/img/bear-mark.svg" alt="">
+        <h2>Build your own crew.</h2>
+        <p>Install Bear in one line, make a couple of profiles and watch them get to work.</p>
+        <div class="actions">
+          <a class="btn btn-primary" href="index.html#install">Get started <svg class="arrow"><use href="assets/img/icons.svg#i-arrow"/></svg></a>
+          <a class="btn btn-discord" data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener"><svg><use href="assets/img/icons.svg#i-discord"/></svg> Show us yours on Discord</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div class="lightbox" hidden role="dialog" aria-modal="true" aria-label="Screenshot, full size">
+    <button class="icon-btn lightbox-x" type="button" aria-label="Close">&times;</button>
+    <img alt="">
+  </div>
+
+  <footer class="site-foot">
+    <div class="container">
+      <div class="foot-grid">
+        <div>
+          <a class="brand" href="./"><img src="assets/img/bear-mark.svg" alt="" width="34" height="34"><span>Bear <span class="brand-accent">Agent</span></span></a>
+          <p>Your own AI agent. It chats, codes, browses, remembers and runs on a schedule, wherever you are.</p>
+        </div>
+        <div>
+          <h4>Product</h4>
+          <ul>
+            <li><a href="index.html#features">Features</a></li>
+            <li><a href="showcase.html">Showcase</a></li>
+            <li><a href="index.html#private">Free &amp; private</a></li>
+            <li><a href="index.html#install">Install</a></li>
+            <li><a href="index.html#themes">Themes</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Resources</h4>
+          <ul>
+            <li><a data-link="repo" data-path="/tree/main/website/docs" href="https://github.com/RPxGoon/bear-agent/tree/main/website/docs" target="_blank" rel="noopener">Documentation</a></li>
+            <li><a data-link="repo" href="https://github.com/RPxGoon/bear-agent" target="_blank" rel="noopener">Source code</a></li>
+            <li><a data-link="repo" data-path="/releases" href="https://github.com/RPxGoon/bear-agent/releases" target="_blank" rel="noopener">Releases</a></li>
+            <li><a href="index.html#faq">FAQ</a></li>
+          </ul>
+        </div>
+        <div>
+          <h4>Community</h4>
+          <ul>
+            <li><a data-link="discord" href="https://discord.gg/WQxUfj9X5x" target="_blank" rel="noopener">Discord</a></li>
+            <li><a data-link="repo" data-path="/issues" href="https://github.com/RPxGoon/bear-agent/issues" target="_blank" rel="noopener">Report a bug</a></li>
+            <li><a href="contact.html">Contact</a></li>
+          </ul>
+        </div>
+      </div>
+      <div class="foot-base">
+        <span>&copy; <span data-year>2026</span> Bear Agent. Open source under the MIT license.</span>
+        <span>Made with <svg style="display:inline;width:.9em;height:.9em;vertical-align:-1px;color:var(--honey)"><use href="assets/img/icons.svg#i-heart"/></svg> and honey.</span>
+      </div>
+    </div>
+  </footer>
+
+  <div class="toast" role="status" aria-live="polite"><svg><use href="assets/img/icons.svg#i-check"/></svg><span class="toast-text"></span></div>
+</body>
+</html>

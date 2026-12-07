@@ -1,4 +1,4 @@
-/* Bear Agent website behaviour: nav, reveals, install tabs, copy buttons, chat demo, themes, contact. */
+/* Bear Agent website behaviour: nav, reveals, install tabs, copy buttons, chat demo, themes, contact, showcase. */
 (function () {
   "use strict";
 
@@ -288,6 +288,37 @@
     });
   }
 
+  /* ── Showcase: click-to-zoom screenshots, calm videos for reduced motion ── */
+
+  function wireShowcase() {
+    var box = $(".lightbox");
+    if (box) {
+      var img = $("img", box);
+      var opener = null;
+      var close = function () {
+        box.hidden = true;
+        img.removeAttribute("src");
+        document.body.style.overflow = "";
+        if (opener) opener.focus();
+      };
+      $$(".shot-img").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          opener = btn;
+          img.src = btn.getAttribute("data-full");
+          img.alt = $("img", btn).alt;
+          box.hidden = false;
+          document.body.style.overflow = "hidden";
+          $(".lightbox-x", box).focus();
+        });
+      });
+      box.addEventListener("click", close);
+      document.addEventListener("keydown", function (e) { if (e.key === "Escape" && !box.hidden) close(); });
+    }
+    if (reducedMotion) {
+      $$(".sc-video").forEach(function (v) { v.removeAttribute("autoplay"); v.pause(); if (!v.closest("a")) v.controls = true; });
+    }
+  }
+
   function init() {
     wireLinks();
     wireThemes();
@@ -298,6 +329,7 @@
     wireCopy();
     wireChatDemo();
     wireContact();
+    wireShowcase();
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", init);
